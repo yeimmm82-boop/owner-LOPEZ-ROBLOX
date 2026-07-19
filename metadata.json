@@ -1,0 +1,8 @@
+{
+  "name": "Remix: owner LOPEZ ROBLOX",
+  "description": "Plataforma web premium \u0027owner LOPEZ ROBLOX\u0027 inspirada en el ecosistema de Roblox, que ofrece inicio de sesión, editor de avatar, inventario, mercado, grupos, mensajería y personalización con un diseño original y profesional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
